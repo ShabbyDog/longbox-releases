@@ -1,0 +1,83 @@
+{
+  "updated": "2026-11-08",
+  "releases": [
+    {
+      "version": "r9",
+      "date": "2026-11-08",
+      "highlights": [
+        { "title": "ShabbyFork server-side reading-list tracking", "text": "On a ShabbyFork server, reading-list context — Keep reading, On deck, New books on deck and in-progress reading lists — lives on the server, so it stays consistent across every device without relying on Google Drive. Stock Komga servers are unaffected." },
+        { "title": "Settings clarity", "text": "A ShabbyFork server is marked in the server list with its version and build, and Sync across devices explains what the server syncs versus what Google Drive or a file sync covers." },
+        { "title": "Komga 2.0.0 readiness", "text": "Migrated off the two book-list endpoints that Komga 2.0 removes, so the app keeps working against upcoming server releases." },
+        { "title": "Launch-crash fix", "text": "Fixed a crash on launch affecting some devices and regions by initializing the ad-consent flow after the UI is in place." }
+      ]
+    },
+    {
+      "version": "r8",
+      "date": "2026-10-27",
+      "highlights": [
+        { "title": "Pinch-to-zoom in the spread view", "text": "After double-tapping a two-page spread to focus one page, you can now pinch to zoom and pan that page; double-tap resets to fitted, or exits the split." },
+        { "title": "Immersive-mode fix", "text": "Opening the next issue no longer kicks you out of full-screen; the status bar stays hidden as it should." }
+      ]
+    },
+    {
+      "version": "r7",
+      "date": "2026-09-30",
+      "highlights": [
+        { "title": "7z comic support", "text": "The app extracts 7z-compressed CBZ and .cb7 archives in the download-fallback path." },
+        { "title": "Snappier page-turns", "text": "Reader read-ahead warms the next two pages plus the previous one, with a larger display cache, so paging either direction is instant." },
+        { "title": "Double-tap corner zoom", "text": "In fit modes, double-tap zooms to the reading-start corner (top-left for left-to-right, top-right for right-to-left)." },
+        { "title": "Sharper two-page spreads", "text": "Spreads decode at twice the display cap, so a split or zoomed spread half stays crisp instead of upscaling from a half-resolution page." }
+      ]
+    },
+    {
+      "version": "r6",
+      "date": "2026-09-15",
+      "highlights": [
+        { "title": "New \"New books on deck\" row", "text": "Surfaces the next issue of a series you'd fully caught up on when a fresh issue is added, kept separate from the regular On deck." },
+        { "title": "Duplicate / stale comics fixed", "text": "After Komga re-scans or re-imports, old copies no longer linger beside the new ones; a series is cleaned up when opened and the background reconcile is hardened." },
+        { "title": "In-progress reading lists tracked individually", "text": "A book that belongs to two reading lists, read through one, no longer marks the other as in progress." },
+        { "title": "Smaller app", "text": "R8 minification, resource shrinking and obfuscation are enabled; the app dropped from about 42.9 MB to 28.1 MB." }
+      ]
+    },
+    {
+      "version": "r5",
+      "date": "2026-09-02",
+      "highlights": [
+        { "title": "On deck refreshes instantly", "text": "The row refreshes the moment you finish a book (offline-safe) — the next issue slides in without a manual dashboard refresh." },
+        { "title": "Series year", "text": "Longbox captures the year Komga shows (the earliest book release date)." },
+        { "title": "Display names", "text": "Choose where names come from, per type, for series and comics; the choice syncs across devices. Untitled comics no longer show their file name as a title." },
+        { "title": "Custom book-name template", "text": "Compose the comic name from tokens such as series title, year and issue number, with a live-preview editor in Settings." },
+        { "title": "Reader page-jump timeline", "text": "A single tap brings up a timeline under the top bar in every mode; drag or tap to jump straight to a page." }
+      ]
+    },
+    {
+      "version": "r4",
+      "date": "2026-08-25",
+      "highlights": [
+        { "title": "In-app guide", "text": "An illustrated tour of reading modes, Guided view, gestures, offline reading, Smart Downloads and reading lists. Opens for new users; reopen any time from Settings → Guide." },
+        { "title": "Report a problem", "text": "From the drawer's About, email a report to the developer with app and device diagnostics, recent logs, the last crash, your description and optional screenshots." },
+        { "title": "Reader rotation fix", "text": "Fixed a crash when rotating the screen in the reader; Guided view now keeps its place across rotation instead of resetting." },
+        { "title": "16 KB memory-page support", "text": "Migrated the on-device ML runtime to LiteRT so the app meets Google Play's 16 KB page-size requirement for newer Android devices." }
+      ]
+    },
+    {
+      "version": "r3",
+      "date": "2026-08-24",
+      "highlights": [
+        { "title": "Cross-device sync (optional, off by default)", "text": "Keep per-series reader mode, guided-view panel layouts, navigation toggles, Smart-download opt-ins and read context matched across devices via your own Google Drive, or a manual JSON export/import. Reading progress continues to sync through your Komga server." },
+        { "title": "Sync and reader refinements", "text": "Fixes and refinements across the sync and reader paths." }
+      ]
+    },
+    {
+      "version": "r2",
+      "date": "2026-08-15",
+      "highlights": [
+        { "title": "Ad-free upgrade", "text": "Remove ads with a one-time purchase or a subscription via Google Play Billing. Free use shows an AdMob banner and an interstitial every five issues, with GDPR and US consent." },
+        { "title": "Server-side deletions reconcile", "text": "Removed series, books, read lists and collections stop showing in the app." },
+        { "title": "Unread-count fixes", "text": "Fixed stale series unread counts, and kept reading-list reading out of the series-based Keep-reading and On-deck rows." },
+        { "title": "Reader fit-trimmed", "text": "Fit-trimmed presents the already-cropped page — no full-page-then-zoom effect." },
+        { "title": "Polish", "text": "New launcher icon and brand assets, and the installed version shown in the drawer's About." }
+      ]
+    }
+  ]
+}
